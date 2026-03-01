@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-###  ポートフォリオサイト→　(https://my-portfolio-seven-beryl-88.vercel.app/)
+###  MyPortfolio >> (https://my-portfolio-seven-beryl-88.vercel.app/)
